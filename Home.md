@@ -2,7 +2,7 @@ Welcome to the coupon_management_api wiki!
 
 API details:
 
-1. Post : localhost:8080/coupon
+1. Post : localhost:8080/coupon 
 for creating cart-wise coupon
 input: 
 {
@@ -13,7 +13,7 @@ input:
     }
 }
 
-2. Post: localhost:8080/coupon
+2. Post: localhost:8080/coupon 
 for creating product-wise coupon
 input:
 {
@@ -25,7 +25,7 @@ input:
     }
 }
 
-3. Post: localhost:8080/coupon
+3. Post: localhost:8080/coupon 
 for creating buy and get coupon
 input:
 {
